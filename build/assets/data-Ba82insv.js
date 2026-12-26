@@ -1,0 +1,1 @@
+import{m as s}from"./admin-D70vrArm.js";const u=r=>`/sedaal-demo/p/${r}`,c=r=>`/sedaal-demo/c/${r}`,f=(r,o)=>r>0?`يبدأ من ${s(r)}`:o,t=r=>r===1?"يوم":r===2?"يومين":r<=10?`${r} أيام`:`${r} يوم`;function l({days_from:r,days_to:o}){return r===null&&o===null?null:!r&&!o?"أول ما يجهز":!r||!o||r===o?t(r||o):`من ${t(r)} لـ${o===2?"يومين":t(o)}`}export{c,f,u as p,l as w};
