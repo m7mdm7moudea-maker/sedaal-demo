@@ -1,0 +1,1 @@
+import{j as s}from"./app-C9zJ82EF.js";import{T as r}from"./thread-logo-B1p4v6J_.js";import"./utils-jAU0Cazi.js";function l({text:o}){return s.jsxs("h1",{className:"hero-name",style:{"--chars":o.length},children:[s.jsx(r,{kind:"horizontal",className:"hero-logo"}),s.jsx("span",{className:"hero-slogan font-display",children:s.jsx("span",{children:o})})]})}export{l as HeroName};
