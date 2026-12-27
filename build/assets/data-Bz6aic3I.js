@@ -1,0 +1,1 @@
+import{p as c}from"./data-Ba82insv.js";function m(e,r){return e!=null&&e.length?e:["women","men"].flatMap(n=>r.find(a=>a.audience===n)??[]).map(n=>({slug:n.slug,name:n.name,url:c(n.slug),price:n.price,image:n.image,complements:[]}))}const s=e=>e.includes("-1000.")?`${e.replace("-1000.","-500.")} 500w, ${e} 1000w`:void 0;export{m as o,s};
